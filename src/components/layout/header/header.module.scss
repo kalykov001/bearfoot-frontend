@@ -1,0 +1,45 @@
+.container {
+  border-bottom: 1px solid white;
+
+  background: #000;
+  padding-block: 30px;
+  p {
+    color: rgba(255, 255, 255, 0.575);
+    transition: 0.7s;
+    &:hover {
+      text-decoration: 1.4px underline;
+      text-underline-offset: 5px;
+      color: white;
+      color: white;
+    }
+  }
+
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+    img {
+      max-width: 150px;
+      cursor: pointer;
+      background: #333333;
+    }
+    .iconsRegister {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      button {
+        font-size: 25px;
+        background: none;
+        color: white;
+      }
+      button:hover {
+        transform: scale(1.34);
+      }
+    }
+  }
+}

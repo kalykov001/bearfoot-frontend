@@ -1,0 +1,46 @@
+.container {
+  background-color: #000;
+  padding-block: 30px;
+  .mainContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    .star {
+      span {
+        color: #6e2405;
+      }
+      color: white;
+    }
+    .bigAbout  {
+         display: flex;
+         justify-content: space-between;
+         align-items: end;
+         .footerAbout {
+             h2 {
+                 color: white;
+        }
+    }
+    
+    .iconsSocial {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        span {
+            font-size: 17px;
+            color: white;
+        }
+    }
+    }
+    .courses {
+        display: flex;
+        justify-content: space-between;
+        .selectCourses {
+            h5 {
+                color: white;
+            }
+        }
+        img {
+             width: 140px;
+        }    }
+  }
+}

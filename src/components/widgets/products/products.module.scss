@@ -1,0 +1,33 @@
+.container {
+  padding-block: 40px;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 35px;
+    p {
+      width: 70%;
+    }
+    .btns {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      button {
+        background: none;
+
+        color: rgb(88, 28, 28);
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+    }
+    .productList {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      overflow-x: auto;
+      width: 100%;
+      scrollbar-width: none;
+    }
+  }
+}

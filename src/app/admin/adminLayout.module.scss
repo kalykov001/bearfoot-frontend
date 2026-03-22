@@ -1,0 +1,36 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 90vh;
+  background: black;
+  color: white;
+}
+
+
+
+.nav {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  background: black;
+  padding-block: 30px;
+}
+
+.nav button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.nav button:hover {
+  opacity: 0.8;
+}
+
+.content {
+  flex: 1;
+  background: white;
+  padding: 40px;
+  color: black;  
+}

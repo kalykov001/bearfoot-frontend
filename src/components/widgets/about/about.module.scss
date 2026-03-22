@@ -1,0 +1,24 @@
+.container {
+  background: #000;
+  padding-block: 40px;
+  color: white;
+  .mainContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    img {
+      max-width: 450px;
+      width: 100%;
+    }
+    .aboutTitle {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+      max-width: 600px;
+      gap: 30px;
+    }
+  }
+}

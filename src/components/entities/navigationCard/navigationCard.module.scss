@@ -1,0 +1,27 @@
+.navigationCard {
+   color: #321c13e9;
+  width: 300px;
+  height: 150px;
+  border: 0.8px solid #000;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  width: 310px;
+  height: 180px;
+  border-radius: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.255);
+  padding: 25px 35px;
+  transition: box-shadow 0.2s ease-in-out;
+  h4 {
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+  }
+  &:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  }
+  span {
+    font-size: 37px;
+  }
+}

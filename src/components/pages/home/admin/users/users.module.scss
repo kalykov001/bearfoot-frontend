@@ -1,0 +1,18 @@
+.container {
+  .mainContainer {
+    .usersTitle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .usersList {
+      overflow-y: auto;
+      height: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scrollbar-width: none;
+    }
+  }
+}

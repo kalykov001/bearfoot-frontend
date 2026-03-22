@@ -1,0 +1,18 @@
+.container {
+    text-align: center;
+    padding-block: 30px;
+.mainContainer {
+  .reviewsList {
+    padding-block: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  button {
+    background-color: #6E2405;
+    color: white;
+    padding: 15px 40px;
+  }
+}
+}

@@ -1,0 +1,90 @@
+.container {
+  padding-block: 20px;
+  height: 100vh;
+  background: #f4f4f4;
+  .mainContainer {
+display: flex;
+  flex-direction: column;
+    background: white;
+    width: 100%;
+    margin: 0 auto;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    img {
+      width: 200px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      background: #000;
+    }
+    .registered {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      input {
+        width: 100%;
+        max-width: 450px;
+        padding: 14px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        margin-bottom: 15px;
+      }
+      h3,
+      p {
+        text-align: start;
+      }
+      h5 {
+        border-block-start: 1px solid #000;
+      }
+      .or {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 20px 0;
+
+        span {
+          flex: 1;
+          height: 1px;
+          background: #ddd;
+        }
+
+        p {
+          color: gray;
+        }
+      }
+      .shopBtn {
+        width: 100%;
+        padding: 15px;
+        border-radius: 12px;
+        background: linear-gradient(90deg, #6b4eff, #4c3cff);
+        color: white;
+        font-size: 16px;
+        margin-bottom: 20px;
+      }
+      .continueBtn {
+        width: 100%;
+        padding: 14px;
+        border-radius: 8px;
+        background: #7a2a00;
+        color: white;
+        font-weight: 600;
+      }
+    }
+    .links {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+      font-size: 12px;
+      color: gray;
+
+      a {
+        color: gray;
+        text-decoration: underline;
+        &:hover {
+          color: blue;
+        }
+      }
+    }
+  }
+}

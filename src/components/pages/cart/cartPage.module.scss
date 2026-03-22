@@ -1,0 +1,39 @@
+.container {
+  height: 90vh;
+  .mainContainer {
+    .mainCart {
+      padding-block: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      h1 {
+        font-weight: 400;
+      }
+      .countinue {
+        cursor: pointer;
+        display: flex;
+        align-items: end;
+        gap: 5px;
+      }
+    }
+
+    .title {
+      padding-block: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      .titleRight {
+        display: flex;
+        gap: 390px;
+      }
+    }
+    .list {
+        height: 450px;
+      overflow-y: auto;
+      scrollbar-width: none;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+}

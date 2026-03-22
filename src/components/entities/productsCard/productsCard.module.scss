@@ -1,0 +1,20 @@
+.productsCard {
+  width: 240px;
+  min-height: 210px;
+  padding: 11px 17px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  img {
+    width: 170px;
+  }
+  .title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    p {
+      color: #00000092;
+    }
+  }
+}

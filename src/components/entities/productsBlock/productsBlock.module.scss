@@ -1,0 +1,34 @@
+.cardGlobal {
+  padding: 20px;
+  width: 450px;
+  height: 290px;
+  border-radius: 20px;
+  border: 1px solid black;
+  .card {
+    display: flex;
+
+    gap: 20px;
+
+    img {
+      width: 180px;
+      height: 180px;
+    }
+    .title {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      p {
+        word-break: break-word;
+        overflow-wrap: break-word;
+        width: 100%;
+      }
+    }
+  }
+  .hr {
+    margin-block: 10px 20px;
+  }
+  .control {
+    display: flex;
+    gap: 20px;
+  }
+}
